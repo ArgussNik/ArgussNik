@@ -54,7 +54,7 @@ Atualmente, divido minha rotina entre estudos formais, projetos pessoais para **
 
 
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SEU_USERNAME\&theme=transparent)
+![GitHub Streak](https://streak-stats.demolab.com?user=ArgussNik\&theme=transparent)
 
 
 
