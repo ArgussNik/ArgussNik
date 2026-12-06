@@ -72,14 +72,9 @@ Atualmente, divido minha rotina entre estudos formais, projetos pessoais para **
 
 ## 📫 Contato
 
-* GitHub: [https://github.com/ArgussNik](https://github.com/ArgussNik)
-* LinkedIn: https://www.linkedin.com/in/nicollas-lima/
-  <br>
-  <a href="https://www.youtube.com/@Argusan-7" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/niko_argus1810/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <br>
- <a href="https://discord.gg/JARSzQpB4C" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:nicovaniaze@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+- LinkedIn: https://www.linkedin.com/in/nicollas-lima
+- GitHub: https://github.com/ArgussNik
+
 
 ---
 
